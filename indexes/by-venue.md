@@ -51,6 +51,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - (2026) **A Safety-Aware Role-Orchestrated Multi-Agent LLM Framework for Behavioral Health Communication Simulation**
 [[📝 Paper](https://arxiv.org/abs/2604.00249)]
 
+- (2026) **A Self-Evolving Agent for Longitudinal Personal Health Management**
+[[📝 Paper](https://arxiv.org/abs/2607.13940)] [[💻 Code](https://github.com/HC-Guo/Self-Evolving_HealthJev)]
+
 - (2026) **A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression**
 [[📝 Paper](https://arxiv.org/abs/2604.19572)]
 
@@ -131,6 +134,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 
 - (2026) **Can "AI" Be a Doctor? A Study of Empathy, Readability, and Alignment in Clinical LLMs**
 [[📝 Paper](https://arxiv.org/abs/2604.20791)]
+
+- (2026) **Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
+[[📝 Paper](https://arxiv.org/abs/2611.33836)]
 
 - (2026) **Can Large Language Models Self-Correct in Medical Question Answering? An Exploratory Study**
 [[📝 Paper](https://arxiv.org/abs/2604.00261)]
@@ -363,6 +369,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - (2026) **MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare**
 [[📝 Paper](https://arxiv.org/abs/2605.11814)]
 
+- (2026) **MedSkill-E²: Evaluating and Evolving Skills for Medical Agents**
+[[📝 Paper](https://arxiv.org/abs/2611.34250)]
+
 - (2026) **MedSkillAudit: A Domain-Specific Audit Framework for Medical Research Agent Skills**
 [[📝 Paper](https://arxiv.org/abs/2604.20441)]
 
@@ -452,6 +461,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 
 - (2026) **Route, Retrieve, Reflect, Repair (R⁴): Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging**
 [[📝 Paper](https://arxiv.org/abs/2601.08192)] [[💻 Code](https://github.com/faiyazabdullah/MultimodalMedAgent)]
+
+- (2026) **RSIMed: Scaling Medical Foundation Models beyond Limited Clinical Data via Retrieval-Grounded Self-Evolution**
+[[📝 Paper](https://arxiv.org/abs/2611.18646)]
 
 - (2026) **S1-NexusAgent: a Self-Evolving Agent Framework for Multidisciplinary Scientific Research**
 [[📝 Paper](https://arxiv.org/abs/2602.01550)]
@@ -797,6 +809,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 [[📝 Paper](https://www.nature.com/articles/s41551-026-01634-6)] [[🌐 Project](http://biomed.drai.cn)] [[💻 Code](https://github.com/BOBQWERA/BioMedAgent)]
 
 ## NeurIPS
+
+- (2026) **MedZERO: Self-Evolving Agents for Open-Ended Medical Reasoning Through Controlled Knowledge Accumulation**
+[[📝 Paper](https://arxiv.org/abs/2610.08327)] [[💻 Code](https://github.com/IcecreamArtist/MedZERO)]
 
 - (2025) **HealthAlign-Agents: Self-Play Reflective Prompting for Culturally Aligned Health Communication in Low-Resource Languages**
 [[📝 Paper](https://neurips.cc/virtual/2025/135933)]

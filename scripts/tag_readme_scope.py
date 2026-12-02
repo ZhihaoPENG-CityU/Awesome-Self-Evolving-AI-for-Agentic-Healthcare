@@ -175,6 +175,14 @@ VERIFIED_SCOPE_2026_11_15 = {
     'self-evolving dual-role deliberation for medication recommendation from clinical records': 'Core',
 }
 
+VERIFIED_SCOPE_2026_11_25 = {
+    'rsimed: scaling medical foundation models beyond limited clinical data via retrieval-grounded self-evolution': 'Core',
+}
+
+VERIFIED_SCOPE_2026_11_27 = {
+    'can its own misses teach an mllm to find small brain metastases?': 'Core',
+}
+
 MED_RE = re.compile(
     r"medical|clinical|health|healthcare|hospital|patient|physician|diagnos|therapy|"
     r"counsel|psychiat|mental |ehr|emr|oncolog|biomed|genomic|protein|cell |trial|"
@@ -217,6 +225,12 @@ def classify(title: str, section: str) -> str:
 
     if t in VERIFIED_SCOPE_2026_11_15:
         return VERIFIED_SCOPE_2026_11_15[t]
+
+    if t in VERIFIED_SCOPE_2026_11_25:
+        return VERIFIED_SCOPE_2026_11_25[t]
+
+    if t in VERIFIED_SCOPE_2026_11_27:
+        return VERIFIED_SCOPE_2026_11_27[t]
 
     if any(x in t for x in FORCE_CORE):
         return "Core"

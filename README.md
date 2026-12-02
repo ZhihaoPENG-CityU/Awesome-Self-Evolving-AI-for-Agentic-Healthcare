@@ -90,6 +90,12 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### 2026
 
+- [Core] (*arXiv'26_11*) **MedSkill-E²: Evaluating and Evolving Skills for Medical Agents**
+  [[📝 Paper](https://arxiv.org/abs/2611.34250)]
+
+- [Core] (*arXiv'26_11*) **Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
+  [[📝 Paper](https://arxiv.org/abs/2611.33836)]
+
 - [Core] (*arXiv'26_11*) **MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution**
   [[📝 Paper](https://arxiv.org/abs/2611.26806)]
 
@@ -101,6 +107,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 - [Core] (*arXiv'26_11*) **Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents**
   [[📝 Paper](https://arxiv.org/abs/2611.22169)]
+
+- [Core] (*arXiv'26_11*) **RSIMed: Scaling Medical Foundation Models beyond Limited Clinical Data via Retrieval-Grounded Self-Evolution**
+  [[📝 Paper](https://arxiv.org/abs/2611.18646)]
 
 - [Core] (*arXiv'26_11*) **MRFoundry: Knowledge-guided agent loops for end-to-end MRI research**
   [[📝 Paper](https://arxiv.org/abs/2611.13289)] [[💻 Code](https://github.com/KeWang0622/MRFoundry)]
@@ -119,6 +128,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 - [Core] (*arXiv'26_10*) **MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery**
   [[📝 Paper](https://arxiv.org/abs/2610.39714)]
+
+- [Core] (*NeurIPS'26*) **MedZERO: Self-Evolving Agents for Open-Ended Medical Reasoning Through Controlled Knowledge Accumulation**
+  [[📝 Paper](https://arxiv.org/abs/2610.08327)] [[💻 Code](https://github.com/IcecreamArtist/MedZERO)]
 
 - [Core] (*Findings of EMNLP'26_10*) **Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records**
   [[📝 Paper](https://aclanthology.org/2026.findings-emnlp.994/)]
@@ -158,6 +170,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 - [Related·B] (*ACM MM'26_07*) **OPERA: Offline Policy-guided Expert Routing and Adaptation for Universal Biomedical Image Analysis**
   [[📝 Paper](https://arxiv.org/abs/2607.25108)] [[DOI](https://doi.org/10.1145/3767308.3836169)] [[💻 Code](https://github.com/HUANGLIZI/OPERA)]
+
+- [Core] (*arXiv'26_07*) **A Self-Evolving Agent for Longitudinal Personal Health Management**
+  [[📝 Paper](https://arxiv.org/abs/2607.13940)] [[💻 Code](https://github.com/HC-Guo/Self-Evolving_HealthJev)]
 
 - [Core] (*arXiv'26_07*) **A Multi-Agent System for Autonomous, Fine-Tuning-Free Clinical Symptom Detection: Development and Validation Study**
   [[📝 Paper](https://arxiv.org/abs/2607.12886)]
@@ -1261,6 +1276,15 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### Medical Diagnosis and Consultation
 
+- [Core] (*arXiv'26_11*) **MedSkill-E²: Evaluating and Evolving Skills for Medical Agents**
+  [[📝 Paper](https://arxiv.org/abs/2611.34250)]
+
+- [Core] (*NeurIPS'26*) **MedZERO: Self-Evolving Agents for Open-Ended Medical Reasoning Through Controlled Knowledge Accumulation**
+  [[📝 Paper](https://arxiv.org/abs/2610.08327)] [[💻 Code](https://github.com/IcecreamArtist/MedZERO)]
+
+- [Core] (*arXiv'26_11*) **RSIMed: Scaling Medical Foundation Models beyond Limited Clinical Data via Retrieval-Grounded Self-Evolution**
+  [[📝 Paper](https://arxiv.org/abs/2611.18646)]
+
 - [Core] (*arXiv'26_11*) **MedicalRSI: Medical Recursive Self-Improving Agents via Clinical Model-Harness Co-Evolution**
   [[📝 Paper](https://arxiv.org/abs/2611.26806)]
 
@@ -1416,6 +1440,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### Medical Imaging and Theranostics
 
+- [Core] (*arXiv'26_11*) **Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
+  [[📝 Paper](https://arxiv.org/abs/2611.33836)]
+
 - [Core] (*arXiv'26_08*) **Towards Fully Automated Medical Imaging Code Generation via Validation-based Context Engineering**
   [[📝 Paper](https://arxiv.org/abs/2608.29016)]
 
@@ -1524,6 +1551,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
   [[📝 Paper](https://arxiv.org/abs/2405.07960)] [[🌐 Project](https://agentclinic.github.io)] [[💻 Code](https://github.com/samuelschmidgall/agentclinic)]
 
 ### Biomedical and Healthcare Research
+
+- [Core] (*arXiv'26_07*) **A Self-Evolving Agent for Longitudinal Personal Health Management**
+  [[📝 Paper](https://arxiv.org/abs/2607.13940)] [[💻 Code](https://github.com/HC-Guo/Self-Evolving_HealthJev)]
 
 - [Core] (*arXiv'26_11*) **MRFoundry: Knowledge-guided agent loops for end-to-end MRI research**
   [[📝 Paper](https://arxiv.org/abs/2611.13289)] [[💻 Code](https://github.com/KeWang0622/MRFoundry)]
