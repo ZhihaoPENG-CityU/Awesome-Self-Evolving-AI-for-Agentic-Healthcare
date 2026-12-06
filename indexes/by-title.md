@@ -142,6 +142,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - **Better with Experience: Self-Evolving LLM Agents for Evidence-Grounded Health Community Notes (EvoNote)** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2606.02215)]
 
+- **BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics** — *arXiv* · **2026**
+  [[📝 Paper](https://arxiv.org/abs/2611.41288)]
+
 - **BioMedAgent: A Self-Evolving LLM Multi-Agent Framework for Autonomous, Tool-Aware Biomedical Data Analyses** — *Nature Biomedical Engineering* · **2026**
   [[📝 Paper](https://www.nature.com/articles/s41551-026-01634-6)] [[🌐 Project](http://biomed.drai.cn)] [[💻 Code](https://github.com/BOBQWERA/BioMedAgent)]
 
@@ -457,6 +460,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - **MASPO: Joint Prompt Optimization for LLM-based Multi-Agent Systems** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2605.06623)] [[💻 Code](https://github.com/wangzx1219/MASPO)]
 
+- **MASTER: Medical Annotation Skills Transferred from Expert Recordings** — *arXiv* · **2026**
+  [[📝 Paper](https://arxiv.org/abs/2612.02289)]
+
 - **MAT-Cell: A Multi-Agent Tree-Structured Reasoning Framework for Batch-Level Single-Cell Annotation** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2604.06269)] [[💻 Code](https://github.com/jiangliu91/MAT-Cell-A-Multi-Agent-Tree-Structured-Reasoning-Framework-for-Batch-Level-Single-Cell-Annotation)]
 
@@ -648,6 +654,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 
 - **SafeRx-Agent: A Knowledge-Grounded Multi-Agent Framework for Safe and Explainable Medication Recommendation** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2605.29146)]
+
+- **Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem** — *arXiv* · **2026**
+  [[📝 Paper](https://arxiv.org/abs/2612.02356)]
 
 - **SAGE: A Self-Evolving Agentic Graph-Memory Engine for Structure-Aware Associative Memory** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2605.12061)]

@@ -90,6 +90,15 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### 2026
 
+- [Core] (*arXiv'26_12*) **Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem**
+  [[📝 Paper](https://arxiv.org/abs/2612.02356)]
+
+- [Core] (*arXiv'26_12*) **MASTER: Medical Annotation Skills Transferred from Expert Recordings**
+  [[📝 Paper](https://arxiv.org/abs/2612.02289)]
+
+- [Core] (*arXiv'26_11*) **BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics**
+  [[📝 Paper](https://arxiv.org/abs/2611.41288)]
+
 - [Core] (*arXiv'26_11*) **MedSkill-E²: Evaluating and Evolving Skills for Medical Agents**
   [[📝 Paper](https://arxiv.org/abs/2611.34250)]
 
@@ -1440,6 +1449,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### Medical Imaging and Theranostics
 
+- [Core] (*arXiv'26_12*) **MASTER: Medical Annotation Skills Transferred from Expert Recordings**
+  [[📝 Paper](https://arxiv.org/abs/2612.02289)]
+
 - [Core] (*arXiv'26_11*) **Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?**
   [[📝 Paper](https://arxiv.org/abs/2611.33836)]
 
@@ -1551,6 +1563,12 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
   [[📝 Paper](https://arxiv.org/abs/2405.07960)] [[🌐 Project](https://agentclinic.github.io)] [[💻 Code](https://github.com/samuelschmidgall/agentclinic)]
 
 ### Biomedical and Healthcare Research
+
+- [Core] (*arXiv'26_12*) **Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem**
+  [[📝 Paper](https://arxiv.org/abs/2612.02356)]
+
+- [Core] (*arXiv'26_11*) **BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics**
+  [[📝 Paper](https://arxiv.org/abs/2611.41288)]
 
 - [Core] (*arXiv'26_07*) **A Self-Evolving Agent for Longitudinal Personal Health Management**
   [[📝 Paper](https://arxiv.org/abs/2607.13940)] [[💻 Code](https://github.com/HC-Guo/Self-Evolving_HealthJev)]

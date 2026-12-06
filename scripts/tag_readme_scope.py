@@ -183,6 +183,12 @@ VERIFIED_SCOPE_2026_11_27 = {
     'can its own misses teach an mllm to find small brain metastases?': 'Core',
 }
 
+VERIFIED_SCOPE_2026_12_05 = {
+    'sage-med-harness: scaling medical agents with a co-evolving component ecosystem': 'Core',
+    'master: medical annotation skills transferred from expert recordings': 'Core',
+    'biomed harness: a traceable, self-improving agentic platform for liquid-biopsy biomarker discovery and patient data analytics': 'Core',
+}
+
 MED_RE = re.compile(
     r"medical|clinical|health|healthcare|hospital|patient|physician|diagnos|therapy|"
     r"counsel|psychiat|mental |ehr|emr|oncolog|biomed|genomic|protein|cell |trial|"
@@ -231,6 +237,9 @@ def classify(title: str, section: str) -> str:
 
     if t in VERIFIED_SCOPE_2026_11_27:
         return VERIFIED_SCOPE_2026_11_27[t]
+
+    if t in VERIFIED_SCOPE_2026_12_05:
+        return VERIFIED_SCOPE_2026_12_05[t]
 
     if any(x in t for x in FORCE_CORE):
         return "Core"
