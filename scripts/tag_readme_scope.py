@@ -189,6 +189,10 @@ VERIFIED_SCOPE_2026_12_05 = {
     'biomed harness: a traceable, self-improving agentic platform for liquid-biopsy biomarker discovery and patient data analytics': 'Core',
 }
 
+VERIFIED_SCOPE_2026_12_10 = {
+    'biomedeureka: turning real-world patient journeys into a self-improving biomedical discovery engine': 'Core',
+}
+
 MED_RE = re.compile(
     r"medical|clinical|health|healthcare|hospital|patient|physician|diagnos|therapy|"
     r"counsel|psychiat|mental |ehr|emr|oncolog|biomed|genomic|protein|cell |trial|"
@@ -240,6 +244,9 @@ def classify(title: str, section: str) -> str:
 
     if t in VERIFIED_SCOPE_2026_12_05:
         return VERIFIED_SCOPE_2026_12_05[t]
+
+    if t in VERIFIED_SCOPE_2026_12_10:
+        return VERIFIED_SCOPE_2026_12_10[t]
 
     if any(x in t for x in FORCE_CORE):
         return "Core"

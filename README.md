@@ -90,6 +90,12 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### 2026
 
+- [Core] (*arXiv'26_12*) **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**
+  [[📝 Paper](https://arxiv.org/abs/2612.10515)]
+
+- [Core] (*arXiv'26_12*) **CoTaP: Co-Evolving Tools and Policy for Medical VLM Agents**
+  [[📝 Paper](https://arxiv.org/abs/2612.09415)]
+
 - [Core] (*arXiv'26_12*) **Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem**
   [[📝 Paper](https://arxiv.org/abs/2612.02356)]
 
@@ -1449,6 +1455,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### Medical Imaging and Theranostics
 
+- [Core] (*arXiv'26_12*) **CoTaP: Co-Evolving Tools and Policy for Medical VLM Agents**
+  [[📝 Paper](https://arxiv.org/abs/2612.09415)]
+
 - [Core] (*arXiv'26_12*) **MASTER: Medical Annotation Skills Transferred from Expert Recordings**
   [[📝 Paper](https://arxiv.org/abs/2612.02289)]
 
@@ -1563,6 +1572,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
   [[📝 Paper](https://arxiv.org/abs/2405.07960)] [[🌐 Project](https://agentclinic.github.io)] [[💻 Code](https://github.com/samuelschmidgall/agentclinic)]
 
 ### Biomedical and Healthcare Research
+
+- [Core] (*arXiv'26_12*) **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**
+  [[📝 Paper](https://arxiv.org/abs/2612.10515)]
 
 - [Core] (*arXiv'26_12*) **Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem**
   [[📝 Paper](https://arxiv.org/abs/2612.02356)]

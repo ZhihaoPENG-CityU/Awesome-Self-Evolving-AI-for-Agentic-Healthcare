@@ -132,6 +132,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - (2026) **BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics**
 [[📝 Paper](https://arxiv.org/abs/2611.41288)]
 
+- (2026) **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**
+[[📝 Paper](https://arxiv.org/abs/2612.10515)]
+
 - (2026) **CAMYLA: Scaling Autonomous Research in Medical Image Segmentation**
 [[📝 Paper](https://arxiv.org/abs/2604.10696)] [[🌐 Project](https://yifangao112.github.io/camyla-page/)]
 
@@ -191,6 +194,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 
 - (2026) **CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery**
 [[📝 Paper](https://arxiv.org/abs/2604.01658)] [[💻 Code](https://github.com/Human-Agent-Society/CORAL)]
+
+- (2026) **CoTaP: Co-Evolving Tools and Policy for Medical VLM Agents**
+[[📝 Paper](https://arxiv.org/abs/2612.09415)]
 
 - (2026) **CreativeBench: Benchmarking and Enhancing Machine Creativity via Self-Evolving Challenges**
 [[📝 Paper](https://arxiv.org/pdf/2603.11863)]

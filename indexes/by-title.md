@@ -148,6 +148,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - **BioMedAgent: A Self-Evolving LLM Multi-Agent Framework for Autonomous, Tool-Aware Biomedical Data Analyses** — *Nature Biomedical Engineering* · **2026**
   [[📝 Paper](https://www.nature.com/articles/s41551-026-01634-6)] [[🌐 Project](http://biomed.drai.cn)] [[💻 Code](https://github.com/BOBQWERA/BioMedAgent)]
 
+- **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine** — *arXiv* · **2026**
+  [[📝 Paper](https://arxiv.org/abs/2612.10515)]
+
 - **CAMYLA: Scaling Autonomous Research in Medical Image Segmentation** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2604.10696)] [[🌐 Project](https://yifangao112.github.io/camyla-page/)]
 
@@ -219,6 +222,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 
 - **CoT-Evo: Evolutionary Distillation of CoT for Scientific Reasoning** — *ICLR* · **2025**
   [[📝 Paper](https://arxiv.org/abs/2510.13166)] [[💻 Code](https://github.com/Irving-Feng/CoT-Evo)]
+
+- **CoTaP: Co-Evolving Tools and Policy for Medical VLM Agents** — *arXiv* · **2026**
+  [[📝 Paper](https://arxiv.org/abs/2612.09415)]
 
 - **CounselBench: A Large-Scale Expert Evaluation and Adversarial Benchmarking of Large Language Models in Mental Health Question Answering** — *arXiv* · **2025**
   [[📝 Paper](https://arxiv.org/abs/2506.08584)]
