@@ -892,6 +892,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 > Entries in this section are tagged **`[Related·D]`** by default (surveys & perspectives). See [Tags](#-tags) for definitions.
 
+- [Related·D] (*IEEE IoT-J'26*) **SAFE-T: A Survey and Framework for Trustworthy Healthcare AI Agents in the Internet of Medical Things**
+  [[📝 Paper](https://doi.org/10.1109/JIOT.2026.3756010)]
+
 - [Related·D] (*npj AI'26*) **AI agent in healthcare: applications, evaluations, and future directions**
   [[📝 Paper](https://www.nature.com/articles/s44387-026-00076-4)]
 
