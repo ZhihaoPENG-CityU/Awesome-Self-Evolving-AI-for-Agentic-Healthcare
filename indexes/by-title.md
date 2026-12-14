@@ -97,6 +97,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - **An agentic framework for autonomous scientific discovery in cancer pathology** — *Nat. Med.* · **2026**
   [[📝 Paper](https://www.nature.com/articles/s41591-026-04357-y)]
 
+- **An AI-for-AI system for multimodal biomedical research** — *Research Square* · **2026**
+  [[📝 Paper](https://doi.org/10.21203/rs.3.rs-12075653/v1)]
+
 - **An autonomous agentic workflow for clinical detection of cognitive concerns using large language models** — *npj Digital Medicine* · **2026**
   [[📝 Paper](https://www.nature.com/articles/s41746-025-02324-4)] [[💻 Code](https://github.com/clai-group/Pythia)]
 

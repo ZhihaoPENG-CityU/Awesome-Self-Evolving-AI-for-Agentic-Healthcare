@@ -853,3 +853,8 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - (2025) **ReclAIm: A Multi-Agent Framework for Monitoring and Correcting Performance Decline in Medical Imaging AI**
 [[📝 Paper](https://arxiv.org/abs/2510.17004)] [[DOI](https://doi.org/10.1148/ryai.250923)]
 
+## Research Square
+
+- (2026) **An AI-for-AI system for multimodal biomedical research**
+[[📝 Paper](https://doi.org/10.21203/rs.3.rs-12075653/v1)]
+

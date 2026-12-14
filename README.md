@@ -102,6 +102,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 - [Core] (*arXiv'26_12*) **MASTER: Medical Annotation Skills Transferred from Expert Recordings**
   [[📝 Paper](https://arxiv.org/abs/2612.02289)]
 
+- [Core] (*Research Square'26_12*) **An AI-for-AI system for multimodal biomedical research**
+  [[📝 Paper](https://doi.org/10.21203/rs.3.rs-12075653/v1)]
+
 - [Core] (*arXiv'26_11*) **BioMed Harness: A Traceable, Self-Improving Agentic Platform for Liquid-Biopsy Biomarker Discovery and Patient Data Analytics**
   [[📝 Paper](https://arxiv.org/abs/2611.41288)]
 
@@ -1572,6 +1575,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
   [[📝 Paper](https://arxiv.org/abs/2405.07960)] [[🌐 Project](https://agentclinic.github.io)] [[💻 Code](https://github.com/samuelschmidgall/agentclinic)]
 
 ### Biomedical and Healthcare Research
+
+- [Core] (*Research Square'26_12*) **An AI-for-AI system for multimodal biomedical research**
+  [[📝 Paper](https://doi.org/10.21203/rs.3.rs-12075653/v1)]
 
 - [Core] (*arXiv'26_12*) **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**
   [[📝 Paper](https://arxiv.org/abs/2612.10515)]
