@@ -90,6 +90,12 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### 2026
 
+- [Core] (*arXiv'26_12*) **CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering**
+  [[📝 Paper](https://arxiv.org/abs/2612.21750)]
+
+- [Core] (*arXiv'26_12*) **RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding**
+  [[📝 Paper](https://arxiv.org/abs/2612.21618)]
+
 - [Core] (*arXiv'26_12*) **BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine**
   [[📝 Paper](https://arxiv.org/abs/2612.10515)]
 
@@ -1698,6 +1704,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### Clinical Decision-Making and Trial Optimization
 
+- [Core] (*arXiv'26_12*) **RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding**
+  [[📝 Paper](https://arxiv.org/abs/2612.21618)]
+
 - [Core] (*Findings of EMNLP'26_10*) **Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records**
   [[📝 Paper](https://aclanthology.org/2026.findings-emnlp.994/)]
 
@@ -1782,6 +1791,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
   [[📝 Paper](https://arxiv.org/abs/2605.01101)]
 
 ### Ethics, Safety, and Limits
+
+- [Core] (*arXiv'26_12*) **CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering**
+  [[📝 Paper](https://arxiv.org/abs/2612.21750)]
 
 - [Core] (*arXiv'26_11*) **Not All Evidence Is Admissible: Evidence Governance for Tool-Augmented Medical Agents**
   [[📝 Paper](https://arxiv.org/abs/2611.22169)]

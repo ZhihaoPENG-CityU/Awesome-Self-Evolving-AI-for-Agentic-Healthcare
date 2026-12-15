@@ -174,6 +174,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - (2026) **Closing Reasoning Gaps in Clinical Agents with Differential Reasoning Learning**
 [[📝 Paper](https://arxiv.org/abs/2602.09945)]
 
+- (2026) **CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering**
+[[📝 Paper](https://arxiv.org/abs/2612.21750)]
+
 - (2026) **Co-Evolving LLM Decision and Skill Bank Agents for Long-Horizon Tasks**
 [[📝 Paper](https://arxiv.org/abs/2604.20987)] [[🌐 Project](https://wuxiyang1996.github.io/COSPLAY_page/)] [[💻 Code](https://github.com/wuxiyang1996/cos-play)]
 
@@ -473,6 +476,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 
 - (2026) **Route, Retrieve, Reflect, Repair (R⁴): Self-Improving Agentic Framework for Visual Detection and Linguistic Reasoning in Medical Imaging**
 [[📝 Paper](https://arxiv.org/abs/2601.08192)] [[💻 Code](https://github.com/faiyazabdullah/MultimodalMedAgent)]
+
+- (2026) **RSI-ICD: Recursive Self-Improvement of Multi-Agent Workflows for Clinical Coding**
+[[📝 Paper](https://arxiv.org/abs/2612.21618)]
 
 - (2026) **RSIMed: Scaling Medical Foundation Models beyond Limited Clinical Data via Retrieval-Grounded Self-Evolution**
 [[📝 Paper](https://arxiv.org/abs/2611.18646)]
