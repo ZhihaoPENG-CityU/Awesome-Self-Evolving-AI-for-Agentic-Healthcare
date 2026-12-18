@@ -556,6 +556,9 @@ Regenerate with: `python scripts/sort_papers_readme.py --write-indexes`
 - **MEMOR-E: In-Context and Fine-Tuned LLM Personalization for Alzheimer's Assistive Robotics** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2605.23941)]
 
+- **Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science** — *arXiv* · **2026**
+  [[📝 Paper](https://arxiv.org/abs/2612.24873)]
+
 - **MemTier: Tiered Memory Architecture and Retrieval Bottleneck Analysis for Long-Running Autonomous AI Agents** — *arXiv* · **2026**
   [[📝 Paper](https://arxiv.org/abs/2605.03675)]
 

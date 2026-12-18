@@ -202,6 +202,10 @@ VERIFIED_SCOPE_2026_12_15 = {
     'clover: verifying recursive self-improvement in open-ended question answering': 'Core',
 }
 
+VERIFIED_SCOPE_2026_12_17 = {
+    'memory-enabled ai agents achieve continual improvement in biomedical science': 'Core',
+}
+
 MED_RE = re.compile(
     r"medical|clinical|health|healthcare|hospital|patient|physician|diagnos|therapy|"
     r"counsel|psychiat|mental |ehr|emr|oncolog|biomed|genomic|protein|cell |trial|"
@@ -262,6 +266,9 @@ def classify(title: str, section: str) -> str:
 
     if t in VERIFIED_SCOPE_2026_12_15:
         return VERIFIED_SCOPE_2026_12_15[t]
+
+    if t in VERIFIED_SCOPE_2026_12_17:
+        return VERIFIED_SCOPE_2026_12_17[t]
 
     if any(x in t for x in FORCE_CORE):
         return "Core"

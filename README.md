@@ -90,6 +90,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
 
 ### 2026
 
+- [Core] (*arXiv'26_12*) **Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science**
+  [[📝 Paper](https://arxiv.org/abs/2612.24873)]
+
 - [Core] (*arXiv'26_12*) **CLOVER: Verifying Recursive Self-Improvement in Open-Ended Question Answering**
   [[📝 Paper](https://arxiv.org/abs/2612.21750)]
 
@@ -1581,6 +1584,9 @@ Entries in the following sections are tagged **`[Core]`** or **`[Related·X]`**.
   [[📝 Paper](https://arxiv.org/abs/2405.07960)] [[🌐 Project](https://agentclinic.github.io)] [[💻 Code](https://github.com/samuelschmidgall/agentclinic)]
 
 ### Biomedical and Healthcare Research
+
+- [Core] (*arXiv'26_12*) **Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science**
+  [[📝 Paper](https://arxiv.org/abs/2612.24873)]
 
 - [Core] (*Research Square'26_12*) **An AI-for-AI system for multimodal biomedical research**
   [[📝 Paper](https://doi.org/10.21203/rs.3.rs-12075653/v1)]
